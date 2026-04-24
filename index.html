@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Study Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#" class="logo">AI<span>Study</span></a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#" class="btn-ghost">Log in</a>
+        <a href="#" class="btn-primary">Get started</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" class="btn-primary" style="text-align:center;margin-top:.5rem">Get started</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        AI-powered learning platform
+      </div>
+      <h1>Study smarter,<br><em>not harder.</em></h1>
+      <p class="hero-sub">Transform any material into smart notes, instant summaries, and personalized study plans — powered by AI.</p>
+      <div class="hero-cta">
+        <a href="#" class="btn-primary btn-lg">Start for free</a>
+        <a href="#" class="btn-outline btn-lg">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          See how it works
+        </a>
+      </div>
+      <p class="hero-note">No credit card required · Free forever plan</p>
+    </div>
+    <div class="hero-visual">
+      <div class="app-mockup">
+        <div class="mockup-header">
+          <div class="mockup-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="mockup-title">AI Study — Dashboard</span>
+        </div>
+        <div class="mockup-body">
+          <div class="mockup-sidebar">
+            <div class="sidebar-item active">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+              Dashboard
+            </div>
+            <div class="sidebar-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              My Notes
+            </div>
+            <div class="sidebar-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              Progress
+            </div>
+            <div class="sidebar-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Planner
+            </div>
+          </div>
+          <div class="mockup-main">
+            <div class="mockup-greeting">Good morning, Alex 👋</div>
+            <div class="mockup-stats">
+              <div class="stat-chip">
+                <div class="stat-num">14</div>
+                <div class="stat-lbl">Notes</div>
+              </div>
+              <div class="stat-chip">
+                <div class="stat-num">3h</div>
+                <div class="stat-lbl">Today</div>
+              </div>
+              <div class="stat-chip accent">
+                <div class="stat-num">92%</div>
+                <div class="stat-lbl">Goal</div>
+              </div>
+            </div>
+            <div class="mockup-card">
+              <div class="card-label">Recent summary</div>
+              <div class="card-title">Chapter 7 — Organic Chemistry</div>
+              <div class="card-bars">
+                <div class="bar" style="width:85%"></div>
+                <div class="bar" style="width:60%"></div>
+                <div class="bar" style="width:72%"></div>
+              </div>
+            </div>
+            <div class="mockup-chat">
+              <div class="chat-bubble ai">Explain covalent bonds in simple terms.</div>
+              <div class="chat-bubble user">A covalent bond is when two atoms share electrons to become stable...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logos -->
+  <section class="logos">
+    <p>Trusted by students at</p>
+    <div class="logo-strip">
+      <span>MIT</span>
+      <span>Stanford</span>
+      <span>Oxford</span>
+      <span>Harvard</span>
+      <span>IIT Delhi</span>
+      <span>NUS</span>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <div class="section-tag">Features</div>
+      <h2>Everything your study<br>sessions need</h2>
+      <p>From raw material to mastery — AI Study handles the heavy lifting.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feat-card feat-large">
+        <div class="feat-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <h3>Smart Notes</h3>
+        <p>Automatically extract key ideas, definitions, and concepts from any lecture, PDF, or video. Tagged and searchable from day one.</p>
+        <div class="feat-preview">
+          <div class="preview-line" style="width:90%"></div>
+          <div class="preview-line" style="width:75%"></div>
+          <div class="preview-tag">📌 Key concept</div>
+          <div class="preview-line" style="width:85%"></div>
+          <div class="preview-line" style="width:50%"></div>
+        </div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <h3>Instant Summaries</h3>
+        <p>Paste any text or upload a document. Get a concise, structured summary in seconds.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3>AI Chat Tutor</h3>
+        <p>Ask anything about your notes or any topic. Get clear explanations, examples, and follow-ups on demand.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <h3>Study Planner</h3>
+        <p>Set exams and goals. AI builds a personalized revision schedule that adapts as you progress.</p>
+      </div>
+      <div class="feat-card feat-accent">
+        <div class="feat-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h3>Progress Tracking</h3>
+        <p>Visual dashboards show your streaks, completion rates, and weak areas — so you always know what to focus on next.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="how-it-works">
+    <div class="section-header">
+      <div class="section-tag">How it works</div>
+      <h2>From material to mastery<br>in three steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">01</div>
+        <h3>Upload your material</h3>
+        <p>Add PDFs, paste text, or drop in a YouTube link. AI Study accepts everything.</p>
+      </div>
+      <div class="step-arrow">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 18 15 12 9 6"/></svg>
+      </div>
+      <div class="step">
+        <div class="step-number">02</div>
+        <h3>AI does the work</h3>
+        <p>Notes are extracted, summaries generated, and your study plan is built automatically.</p>
+      </div>
+      <div class="step-arrow">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 18 15 12 9 6"/></svg>
+      </div>
+      <div class="step">
+        <div class="step-number">03</div>
+        <h3>Learn and review</h3>
+        <p>Chat with your AI tutor, follow your plan, and track your progress to exam day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing" id="pricing">
+    <div class="section-header">
+      <div class="section-tag">Pricing</div>
+      <h2>Simple, honest pricing</h2>
+      <p>Start free. Upgrade only when you need more.</p>
+    </div>
+    <div class="pricing-toggle">
+      <span class="toggle-label active" id="monthlyLabel">Monthly</span>
+      <button class="toggle-switch" id="billingToggle" aria-label="Toggle billing period">
+        <span class="toggle-thumb"></span>
+      </button>
+      <span class="toggle-label" id="annualLabel">Annual <span class="save-badge">Save 25%</span></span>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="plan-name">Free</div>
+        <div class="plan-price">
+          <span class="price-amount" data-monthly="0" data-annual="0">$0</span>
+          <span class="price-period">/ month</span>
+        </div>
+        <p class="plan-desc">Perfect for getting started with AI-powered studying.</p>
+        <a href="#" class="btn-outline plan-btn">Get started free</a>
+        <ul class="plan-features">
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>50 AI summaries / month</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Basic note organization</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 AI chat messages / day</li>
+          <li class="muted"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Study planner</li>
+          <li class="muted"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Progress analytics</li>
+        </ul>
+      </div>
+      <div class="price-card featured">
+        <div class="popular-badge">Most popular</div>
+        <div class="plan-name">Premium</div>
+        <div class="plan-price">
+          <span class="price-amount" data-monthly="9" data-annual="7">$9</span>
+          <span class="price-period">/ month</span>
+        </div>
+        <p class="plan-desc">For serious students who want every advantage.</p>
+        <a href="#" class="btn-primary plan-btn">Upgrade to Premium</a>
+        <ul class="plan-features">
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Unlimited summaries</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Smart note tagging & search</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Unlimited AI chat</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Full study planner</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Progress analytics</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="section-header">
+      <div class="section-tag">FAQ</div>
+      <h2>Common questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">What file types does AI Study support?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a">We support PDFs, Word documents (.docx), plain text, and YouTube video links. More formats coming soon.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is my data private?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a">Yes. Your notes and documents are private to your account and are never used to train AI models.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I cancel my Premium subscription anytime?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a">Absolutely. Cancel at any time from your account settings. You'll retain Premium access until the end of your billing period.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is there a student discount?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a">Yes! Verify your student email and get 40% off Premium. Reach out to our support team to apply.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="cta-bg">
+      <div class="blob blob-3"></div>
+    </div>
+    <h2>Ready to study smarter?</h2>
+    <p>Join thousands of students already using AI Study to ace their exams.</p>
+    <a href="#" class="btn-primary btn-lg">Get started for free</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo">AI<span>Study</span></a>
+        <p>Smart learning, powered by AI.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#">Features</a>
+          <a href="#">Pricing</a>
+          <a href="#">Changelog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 AI Study Assistant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
